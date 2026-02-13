@@ -1,14 +1,19 @@
-- 👋 Hi, I’m @SyeedBilal
-- 👀 I’m interested in Backend Development
-- 🌱 I’m currently learning nodeJs
-- Technical Skills:
-Programming: JavaScript, C++
-Frontend Development: React, Tailwind CSS, HTML, CSS
-Data Structures and Algorithms
-- 💞️ I’m looking to collaborate on ...Full Stack Web Development team 
-- 📫 How to reach me ...syeedbilalkirmaney@gmail.com
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+👋 Hi, I’m Syeed Bilal
+💻 3rd-year Computer Science student passionate about building reliable systems and writing clean code.
+
+🔧 Aspiring DevOps Engineer with hands-on experience in automation, CI/CD workflows, infrastructure tooling, and cloud basics — always exploring smarter ways to ship software faster and more securely.
+
+🧠 DSA Enthusiast — I enjoy tackling algorithmic challenges, optimizing solutions, and strengthening problem-solving skills.
+
+🚀 On GitHub I share:
+
+DevOps projects (automation scripts, pipelines, infrastructure templates)
+
+DSA practice and solutions
+
+Small tools and utilities I build while learning
+
+Let’s build, learn, and grow together! 👨‍💻
 
 <!---
 SyeedBilal/SyeedBilal is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
