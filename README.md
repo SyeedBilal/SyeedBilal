@@ -1,9 +1,9 @@
 👋 Hi, I’m Syeed Bilal
-💻 3rd-year Computer Science student passionate about building reliable systems and writing clean code.
+💻 4th-year Computer Science student passionate about building reliable systems and writing clean code.
 
-🔧 Aspiring DevOps Engineer with hands-on experience in automation, CI/CD workflows, infrastructure tooling, and cloud basics — always exploring smarter ways to ship software faster and more securely.
+ DevOps Engineer with hands-on experience in automation, CI/CD workflows, infrastructure tooling, and cloud basics — always exploring smarter ways to ship software faster and more securely.
 
-🧠 DSA Enthusiast — I enjoy tackling algorithmic challenges, optimizing solutions, and strengthening problem-solving skills.
+Worked with the backend systems to deliver reliable and scalable softwares ensuring concurrency and scalability.
 
 🚀 On GitHub I share:
 
